@@ -122,3 +122,7 @@ cat ~/.ccproxy/ccproxy-custom-hooks/VERSION
 - [CCProxy Documentation](https://github.com/starbased-co/ccproxy)
 - [LiteLLM Documentation](https://docs.litellm.ai)
 - [Claude Code](https://claude.com/claude-code)
+
+## License
+
+MIT. See [LICENSE](LICENSE).
